@@ -1,0 +1,7 @@
+step,rows_removed,value_removed,share_of_raw_rows
+Exact duplicate lines,11812,60734.520000000004,0.011304993645008652
+Bad-debt adjustments (invoice 'A…'),6,169738.19999999998,5.742462061467314e-06
+Cancellations / returns (kept separately),19104,1462797.7500000002,0.018283999203711928
+Zero or negative quantity / price,6014,0.0,0.005755861139610738
+"Non-product codes (postage, fees, vouchers…)",4574,821351.5179999999,0.004377670244858582
+No customer ID (guest checkout),226761,2575278.9,0.21702773992006494
